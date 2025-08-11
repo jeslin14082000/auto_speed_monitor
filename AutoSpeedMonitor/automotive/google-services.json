@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "850281792420",
+    "project_id": "autobox-20830",
+    "storage_bucket": "autobox-20830.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850281792420:android:5bb494281f27c58d0b3731",
+        "android_client_info": {
+          "package_name": "com.project.autobox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw6ZrWC140UAQ9jB4oQiao_d2yI3bDDfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850281792420:android:2c772c02343db7c10b3731",
+        "android_client_info": {
+          "package_name": "com.project.autoboxlistener"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw6ZrWC140UAQ9jB4oQiao_d2yI3bDDfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850281792420:android:c5c19ba9724c60540b3731",
+        "android_client_info": {
+          "package_name": "com.project.autospeedmonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw6ZrWC140UAQ9jB4oQiao_d2yI3bDDfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

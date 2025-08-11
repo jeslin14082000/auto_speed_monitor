@@ -1,0 +1,70 @@
+[debug] [2025-08-11T06:08:16.991Z] ----------------------------------------------------------------------
+[debug] [2025-08-11T06:08:16.993Z] Command:       /home/sweng10/.nvm/versions/node/v20.19.4/bin/node /home/sweng10/.npm-global/bin/firebase emulators:start --only database
+[debug] [2025-08-11T06:08:16.993Z] CLI Version:   14.12.0
+[debug] [2025-08-11T06:08:16.993Z] Platform:      linux
+[debug] [2025-08-11T06:08:16.993Z] Node Version:  v20.19.4
+[debug] [2025-08-11T06:08:16.994Z] Time:          Mon Aug 11 2025 11:38:16 GMT+0530 (India Standard Time)
+[debug] [2025-08-11T06:08:16.994Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-11T06:08:17.194Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-11T06:08:17.194Z] > authorizing via signed-in user (jeslingeorgejames@gmail.com)
+[debug] [2025-08-11T06:08:17.219Z] openjdk version "11.0.28" 2025-07-15
+
+[debug] [2025-08-11T06:08:17.220Z] OpenJDK Runtime Environment (build 11.0.28+6-post-Ubuntu-1ubuntu124.04.1)
+OpenJDK 64-Bit Server VM (build 11.0.28+6-post-Ubuntu-1ubuntu124.04.1, mixed mode, sharing)
+
+[debug] [2025-08-11T06:08:17.223Z] Parsed Java major version: 11
+[info] i  emulators: Starting emulators: database {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: database"}}
+[debug] [2025-08-11T06:08:17.228Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-08-11T06:08:17.228Z] [database] Database Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-08-11T06:08:17.229Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"database":[{"address":"127.0.0.1","family":"IPv4","port":9000}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-08-11T06:08:17.233Z] [hub] writing locator at /tmp/hub-autobox-20830.json
+[debug] [2025-08-11T06:08:17.237Z] Checked if tokens are valid: true, expires at: 1754894268446
+[debug] [2025-08-11T06:08:17.237Z] Checked if tokens are valid: true, expires at: 1754894268446
+[debug] [2025-08-11T06:08:17.238Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/autobox-20830 [none]
+[debug] [2025-08-11T06:08:17.730Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/autobox-20830 200
+[debug] [2025-08-11T06:08:17.730Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/autobox-20830 {"projectId":"autobox-20830","projectNumber":"850281792420","displayName":"AutoBox","name":"projects/autobox-20830","resources":{"hostingSite":"autobox-20830","realtimeDatabaseInstance":"autobox-20830-default-rtdb"},"state":"ACTIVE","etag":"1_33bacc81-0c52-47d1-a437-ed1ce6876947"}
+[debug] [2025-08-11T06:08:17.731Z] database rules config:  []
+[warn] ⚠  database: Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration. {"metadata":{"emulator":{"name":"database"},"message":"Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration."}}
+[debug] [2025-08-11T06:08:17.737Z] Ignoring unsupported arg: projectId {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: projectId"}}
+[debug] [2025-08-11T06:08:17.738Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-08-11T06:08:17.739Z] Ignoring unsupported arg: rules {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: rules"}}
+[debug] [2025-08-11T06:08:17.739Z] Starting Database Emulator with command {"binary":"java","args":["-Duser.language=en","-jar","/home/sweng10/.cache/firebase/emulators/firebase-database-emulator-v4.11.2.jar","--host","127.0.0.1","--port",9000,"--single_project_mode","Warning"],"optionalArgs":["port","host","functions_emulator_port","functions_emulator_host","single_project_mode"],"joinArgs":false,"shell":false,"port":9000} {"metadata":{"emulator":{"name":"database"},"message":"Starting Database Emulator with command {\"binary\":\"java\",\"args\":[\"-Duser.language=en\",\"-jar\",\"/home/sweng10/.cache/firebase/emulators/firebase-database-emulator-v4.11.2.jar\",\"--host\",\"127.0.0.1\",\"--port\",9000,\"--single_project_mode\",\"Warning\"],\"optionalArgs\":[\"port\",\"host\",\"functions_emulator_port\",\"functions_emulator_host\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":9000}"}}
+[info] i  database: Database Emulator logging to database-debug.log {"metadata":{"emulator":{"name":"database"},"message":"Database Emulator logging to \u001b[1mdatabase-debug.log\u001b[22m"}}
+[debug] [2025-08-11T06:08:18.156Z] WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by io.netty.util.internal.ReflectionUtil (file:/home/sweng10/.cache/firebase/emulators/firebase-database-emulator-v4.11.2.jar) to field sun.nio.ch.SelectorImpl.selectedKeys
+WARNING: Please consider reporting this to the maintainers of io.netty.util.internal.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release {"metadata":{"emulator":{"name":"database"},"message":"WARNING: An illegal reflective access operation has occurred\nWARNING: Illegal reflective access by io.netty.util.internal.ReflectionUtil (file:/home/sweng10/.cache/firebase/emulators/firebase-database-emulator-v4.11.2.jar) to field sun.nio.ch.SelectorImpl.selectedKeys\nWARNING: Please consider reporting this to the maintainers of io.netty.util.internal.ReflectionUtil\nWARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations\nWARNING: All illegal access operations will be denied in a future release"}}
+[debug] [2025-08-11T06:08:18.156Z] 
+ {"metadata":{"emulator":{"name":"database"},"message":"\n"}}
+[debug] [2025-08-11T06:08:18.567Z] 11:38:18.566 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+ {"metadata":{"emulator":{"name":"database"},"message":"11:38:18.566 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started\n"}}
+[debug] [2025-08-11T06:08:18.668Z] 11:38:18.668 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+ {"metadata":{"emulator":{"name":"database"},"message":"11:38:18.668 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000\n"}}
+[debug] [2025-08-11T06:08:18.766Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: connect ECONNREFUSED 127.0.0.1:40001. If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌──────────┬────────────────┬────────────────────────────────┐
+│ Emulator │ Host:Port      │ View in Emulator UI            │
+├──────────┼────────────────┼────────────────────────────────┤
+│ Database │ 127.0.0.1:9000 │ http://127.0.0.1:4000/database │
+└──────────┴────────────────┴────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2025-08-11T06:09:45.130Z] 11:39:45.129 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO com.firebase.core.namespace.NamespaceActor - autobox-20830-default-rtdb successfully activated FBKV (SurveyIdle(0)) wait: 96ms, init: 0ms
+ {"metadata":{"emulator":{"name":"database"},"message":"11:39:45.129 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO com.firebase.core.namespace.NamespaceActor - autobox-20830-default-rtdb successfully activated FBKV (SurveyIdle(0)) wait: 96ms, init: 0ms\n"}}
+[debug] [2025-08-11T06:22:11.666Z] 11:52:11.661 [FirebaseWorkerPool-1-1] WARN com.firebase.core.persistence.backend.dummy.EmulatorMetadataPersistence - Multiple projectIds are not recommended in single project mode. Requested 
+namespace autobox-20830, but the emulator is configured for autobox-20830-default-rtdb. To 
+opt-out of single project mode add/set the singleProjectMode: false property in 
+the firebase.json emulators config. 
+ {"metadata":{"emulator":{"name":"database"},"message":"11:52:11.661 [FirebaseWorkerPool-1-1] WARN com.firebase.core.persistence.backend.dummy.EmulatorMetadataPersistence - Multiple projectIds are not recommended in single project mode. Requested \nnamespace autobox-20830, but the emulator is configured for autobox-20830-default-rtdb. To \nopt-out of single project mode add/set the singleProjectMode: false property in \nthe firebase.json emulators config. \n"}}
+[debug] [2025-08-11T06:22:11.669Z] 11:52:11.668 [NamespaceSystem-akka.actor.default-dispatcher-12] INFO com.firebase.core.namespace.NamespaceActor - autobox-20830 successfully activated FBKV (SurveyIdle(0)) wait: 4ms, init: 0ms
+ {"metadata":{"emulator":{"name":"database"},"message":"11:52:11.668 [NamespaceSystem-akka.actor.default-dispatcher-12] INFO com.firebase.core.namespace.NamespaceActor - autobox-20830 successfully activated FBKV (SurveyIdle(0)) wait: 4ms, init: 0ms\n"}}
